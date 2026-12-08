@@ -2,7 +2,7 @@
 
 Compare 600+ U.S. colleges by major, net price, tuition, graduation rate, median debt and median earnings 10 years after entry, from the U.S. Department of Education College Scorecard.
 
-- Live: https://college-cost-explorer.pages.dev/  (Cloudflare Pages project `college-cost-explorer`, account c52d4a99df796c54e477605f02dbfcf8)
+- Live: https://collegecostexplorer.com/  (Cloudflare Pages project `college-cost-explorer`, account c52d4a99df796c54e477605f02dbfcf8)
 - Owner: DRV Staffing LLC (Daniel Vahab). Cost: $0 (GitHub Actions free minutes + Cloudflare Pages free tier).
 - Updates: GitHub Actions workflow `.github/workflows/update.yml`, monthly, plus a manual **Run workflow** button (Actions tab). It refreshes the data, rebuilds and redeploys. Nothing depends on any personal computer or assistant.
 
