@@ -1,0 +1,39 @@
+{
+  "publisher": "DRV Staffing LLC",
+  "contact_email": "daniel@drvstaffing.com",
+  "adsense_client": "ca-pub-XXXXXXXXXXXXXXXX",
+  "adsense_slots": {
+    "top": "",
+    "mid": "",
+    "bottom": ""
+  },
+  "legal_date": "2026-12-08",
+  "name": "College Cost Explorer",
+  "slug": "college-cost-explorer",
+  "site_url": "https://college-cost-explorer.pages.dev",
+  "ga4_id": "G-JW1NEY88T3",
+  "indexnow_key": "d65d1b4201db4647ea639d4c7a3f0e0b",
+  "description": "Compare 600+ U.S. colleges by major, net price, tuition, graduation rate, median debt and median earnings 10 years after entry, from the U.S. Department of Education College Scorecard.",
+  "og_tagline": "Compare colleges by net price, graduation rate, debt and earnings",
+  "theme_color": "#1e3a5f",
+  "favicon_text": "🎓",
+  "jsonld_type": "WebApplication",
+  "app_category": "EducationalApplication",
+  "changefreq": "monthly",
+  "about_paras": [
+    "College Cost Explorer helps students and families compare more than 600 U.S. bachelor's-degree colleges on the numbers that decide whether a degree pays off: average net price after aid, tuition, graduation rate, median debt and median earnings 10 years after entry.",
+    "Filter by major, state, type and budget, build a shortlist with one tap, and compare colleges side by side. A value score blends earnings, graduation rate and net price."
+  ],
+  "sources": [
+    {
+      "name": "U.S. Department of Education, College Scorecard",
+      "url": "https://collegescorecard.ed.gov/data/",
+      "note": "costs, aid, graduation rates, debt and earnings (public domain)"
+    }
+  ],
+  "update_note": "The page re-checks the College Scorecard every month and updates every number automatically. The Department of Education refreshes Scorecard data a few times a year.",
+  "disclaimer": "Figures are institutional medians and averages, not guarantees for any individual student. Confirm current tuition and aid with each college.",
+  "footer_note": "Data: U.S. Department of Education College Scorecard.",
+  "privacy_thirdparty": "All college data is stored in the page, so your browser does not contact the College Scorecard when you visit. Links to college websites open only when you press them.",
+  "data_date": "2026-12-08"
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://college-cost-explorer.pages.dev/sitemap.xml
